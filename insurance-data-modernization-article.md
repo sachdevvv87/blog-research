@@ -1,8 +1,11 @@
-Meta Title: Insurance Data Modernization: Architecture, Roadmap and Controls
-Meta Description: Learn how insurers modernize policy and claims data on a cloud data platform without replacing the core: architecture, extraction methods, roadmap and controls.
-URL Slug: insurance-data-modernization
-
 # Insurance Data Modernization: From Legacy Policy and Claims Systems to a Cloud Data Platform
+
+<!--kv-->
+| Reference Links | <https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy26/q4/An-AI-Future-For-Insurance-FY26-TL-Report.pdf><br><https://www.mckinsey.com/industries/financial-services/our-insights/how-p-and-c-insurers-can-successfully-modernize-core-systems><br><https://www.ibm.com/think/news/what-1700-chief-data-officers-are-saying-about-data-ai><br><https://learn.microsoft.com/en-us/fabric/onelake/onelake-medallion-lakehouse-architecture><br><https://learn.microsoft.com/en-us/fabric/mirroring/overview><br><https://learn.microsoft.com/en-us/azure/architecture/example-scenario/mainframe/mainframe-midrange-data-replication-azure-qlik><br><https://news.microsoft.com/source/emea/2026/05/baloise-modernizes-its-data-platform-with-microsoft-fabric-and-altyca/><br><https://www.guidewire.com/resources/blog/developers/get-to-know-cloud-data-access-webinar-guide-and-highlights><br><https://www.duckcreek.com/wp-content/uploads/2026/06/DC_Product-Sheet_Clarity.pdf><br><https://content.naic.org/sites/default/files/model-law-668.pdf> |
+| Target Keyword | **Primary Keywords**<br>insurance data modernization<br>**Secondary Keywords**<br>data modernization in insurance<br>insurance data platform<br>insurance cloud data platform<br>insurance legacy system modernization<br>insurance data migration<br>insurance data modernization roadmap<br>insurance data modernization cost<br>insurance data architecture |
+| Meta Tags | **Meta Title:** Insurance Data Modernization: Architecture and Roadmap<br>**Meta Description:** Learn how insurers modernize policy and claims data on a cloud platform without a core replacement, with a layered architecture, five-phase roadmap and controls<br>**Slug:** insurance-data-modernization |
+| Internal Links | [big data development](https://multiqos.com/big-data-development-services/)<br>[data pipeline automation](https://multiqos.com/blogs/data-pipeline-automation/)<br>[data engineering consulting company](https://multiqos.com/data-engineering-services/)<br>[Azure Databricks](https://multiqos.com/azure-databricks-services/)<br>[Microsoft Fabric](https://multiqos.com/microsoft-fabric-consulting-services/) |
+| Blog Summary | Insurance data modernization makes policy and claims data usable for analytics and AI without waiting for a core replacement. This guide covers the layered target architecture, how to extract data from each legacy source, a five-phase roadmap with exit gates, the six budget lines, and the controls that prove the data is right. |
 
 The AI project is approved. A sponsor is named, the budget is booked, and the use case sits on a slide. Then the data science team asks for five years of claims history joined to policy terms and billing status, and the answer is a month of manual extracts from three systems that were never built to talk to each other.
 
@@ -12,7 +15,7 @@ The reflex is to look at the core. Replace the policy administration system, the
 
 Insurance data modernization answers both by leaving the systems of record alone. It extracts policy, claims and billing data from them, reconciles it against finance, and publishes it on a governed cloud data platform that analytics and AI can read.
 
-So why wait for the core?
+So, ***why wait for the core?***
 
 The decision does not turn on which core platform you buy next. It turns on which data domain you can prove first. Especially for a regional or mid-size carrier, starting with claims and matching paid, reserved and recovered totals to the claims system gives finance a reason to trust the platform before anyone builds a model on top of it.
 
@@ -22,7 +25,7 @@ This guide covers one four-layer target architecture, five extraction methods fo
 
 Five kinds of data answer most insurance questions, and each one lives somewhere different. Policy records hold coverage, limits and premium by effective date. Claims systems hold reported losses, reserves and settlements. Billing holds payments and balances. Customer data identifies the party behind all three, and documents such as adjuster notes, forms and photos hold the evidence.
 
-They connect through keys. A claim carries a policy number and a loss date, so it can be matched to the policy version in force that day, then to billing to see whether coverage had lapsed for nonpayment. Without that join, "what did we pay on lapsed policies?" takes an analyst and a week. With it, the query runs in seconds, because the join was built once on the platform instead of in every spreadsheet.
+They connect through keys. A claim carries a policy number and a loss date, so it can be matched to the policy version in force that day, then to billing to see whether coverage had lapsed for nonpayment. Without that join, "what did we pay on lapsed policies?" takes an analyst and a week. IBM's November 2025 study of 1,700 chief data officers found that [83% say data silos hinder innovation](https://www.ibm.com/think/news/what-1700-chief-data-officers-are-saying-about-data-ai) and real-time analytics, and the lapsed-policy question is a small example of why. Modernization builds the join once, on one governed platform, instead of in every spreadsheet.
 
 ### What Moves
 
@@ -38,7 +41,7 @@ Not a core replacement and not a server move. Nothing is switched off on day one
 
 ## Why Modernize the Data Before You Replace the Core
 
-Replacing a policy administration or claims system touches everything at once: data migration, workflows, integrations, training and regulatory filings. McKinsey puts the timeline at [three to five years for a purchased and configured platform, and five to ten years for a custom build](https://www.mckinsey.com/industries/financial-services/our-insights/how-p-and-c-insurers-can-successfully-modernize-core-systems). Reporting, analytics and AI wait in the queue for all of it, which is a long time for a team with an approved use case this year.
+Replacing a policy administration or claims system touches everything at once: data migration, workflows, integrations, training and regulatory filings. McKinsey's May 2025 analysis puts the timeline at [three to five years for a purchased and configured platform, and five to ten years for a custom build](https://www.mckinsey.com/industries/financial-services/our-insights/how-p-and-c-insurers-can-successfully-modernize-core-systems). Reporting, analytics and AI wait in the queue for all of it, which is a long time for a team with an approved use case this year.
 
 | Evaluation Factor | Core System Replacement | Data Modernization |
 | --- | --- | --- |
@@ -69,7 +72,7 @@ Think of a commercial kitchen. Ingredients arrive in the walk-in exactly as deli
 
 ### Platform Choice: Fabric, Databricks or Snowflake
 
-The right platform follows your existing stack and skills, not a feature race.
+The right platform follows your existing stack and skills, not a feature race. A Microsoft estate points toward [Microsoft Fabric](https://multiqos.com/microsoft-fabric-consulting-services/), a team with a deep Spark bench toward [Azure Databricks](https://multiqos.com/azure-databricks-services/), and a SQL-first team toward Snowflake.
 
 | Factor | Microsoft Fabric | Azure Databricks | Snowflake |
 | --- | --- | --- | --- |
@@ -78,7 +81,7 @@ The right platform follows your existing stack and skills, not a feature race.
 | Integration requirements | Mirrors SQL Server and Oracle; takes mainframe change feeds | Takes streaming change logs directly | Duck Creek Clarity is built on it |
 | Workload needs | Governed reporting with some modeling | Heavy processing, machine learning, unstructured data | SQL analytics, reporting, data sharing |
 
-Baloise took the Microsoft route. After a structured evaluation it [chose Fabric as its data foundation](https://news.microsoft.com/source/emea/2026/05/baloise-modernizes-its-data-platform-with-microsoft-fabric-and-altyca/), built medallion layers with dbt for modeling, and put a star-schema warehouse in the gold layer, which consolidated and simplified its data landscape. The choice is also less permanent than it looks, since Fabric can mirror Snowflake data and surface Azure Databricks tables.
+Baloise took the Microsoft route. After a structured evaluation it chose Fabric as its data foundation, built medallion layers with dbt for modeling, and put a star-schema warehouse in the gold layer, which consolidated and simplified its data landscape. The choice is also less permanent than it looks, since Fabric can mirror Snowflake data and surface Azure Databricks tables.
 
 ## How to Get Policy and Claims Data Out of Legacy Systems
 
@@ -102,15 +105,13 @@ Clarity Data Foundation unifies policy, billing, claims and external data, built
 
 ### Files, PDFs and Spreadsheets
 
-Scheduled loads bring the files in, and document extraction turns PDFs into searchable text linked to the claim.
+Scheduled loads bring the files in, and document extraction turns PDFs into searchable text linked to the claim. Adjuster notes, photos and scanned forms are unstructured, so they call for [big data development](https://multiqos.com/big-data-development-services/) depth as well as ordinary loading.
 
 Think of a house with plumbing from different decades. You do not tear out the walls, you fit an adapter to each pipe. Then again, adapters add up: every extra method is one more thing someone must monitor, so retire any that a single platform feature can replace.
 
-Want a second opinion on which method fits each of your sources?
+Get a source-by-source extraction review before you commit any budget.
 
-[CTA: Book a 30-minute review of your policy and claims data sources.]
-
-[Button: Talk to Our Data Engineers]
+**CTA:** Book a Data Source Review
 
 ## A Five-Phase Insurance Data Modernization Roadmap With Timelines
 
@@ -124,7 +125,7 @@ Treat modernization as five bounded phases, each with an owner and an exit gate.
 | 4. Policy and billing | 21 to 32 | Policy and billing joined to claims | Data engineering, finance | Premium matches finance |
 | 5. AI and retirement | From 33 | First AI use case; old extracts retired | Data science, data engineering | One legacy report switched off |
 
-The gates carry the weight. Phase 3 does not close because the pipeline ran. It closes because finance agrees with the totals. Then again, a gate that keeps failing is useful information, because it usually means a source system's business rules were never written down.
+The gates carry the weight. Phase 2 does not close because a pipeline was built. It closes because the daily load runs without a human, and that is where mature [data pipeline automation](https://multiqos.com/blogs/data-pipeline-automation/) earns its keep. Phase 3 closes only when finance agrees with the totals. Then again, a gate that keeps failing is useful information, because it usually means a source system's business rules were never written down.
 
 ### What the Budget Has to Cover
 
@@ -161,24 +162,20 @@ Apply access limits, encryption and oversight of third-party providers. The NAIC
 
 ## What to Ask a Data Engineering Partner About Your Policy and Claims Data
 
-Skip the generic vendor checklist. These four questions test insurance data experience:
+Skip the generic vendor checklist. A [data engineering consulting company](https://multiqos.com/data-engineering-services/) earns the shortlist by answering these four questions with specifics:
 
 1. **Which policy and claims sources have you extracted from, and how?** Look for named systems and methods, not "we integrate with anything."
 2. **How will you prove premium and reserve totals match?** The answer should name control totals and who signs them.
 3. **What do we own and run ourselves after handover?** Pipelines, documentation and access should transfer to your team.
 4. **Can you deliver one claims domain as a paid first phase?** A small first phase tests the partnership before you commit the program.
 
-MultiQoS runs [data engineering services](https://multiqos.com/data-engineering-services/) on [Microsoft Fabric](https://multiqos.com/microsoft-fabric-consulting-services/) and [Azure Databricks](https://multiqos.com/azure-databricks-services/), and scopes engagements in this phased, gate-based way.
-
-## Conclusion: Start With One Business Question
+## Conclusion
 
 Most carriers do not need to replace a working policy or claims system to make their data useful. Keep the systems of record where they still serve the business. Modernize one domain at a time. Release each phase's budget only when reconciliation passes.
 
-Your first step is small: pick one policy or claims question your leadership cannot answer today, list the data it needs, and let that list define phase one.
+Your first step is small: pick one policy or claims question your leadership cannot answer today, list the data it needs, and let that list define phase one. Curious how MultiQoS would scope it? A paid first phase on your real claims data can answer that.
 
-[CTA: Scope your first claims domain with a MultiQoS data engineer.]
-
-[Button: Start the Scoping Call]
+**CTA:** Talk to Our Data Engineers
 
 ## FAQs
 
@@ -201,3 +198,5 @@ It depends on source count, data volume and the length of the parallel run. Use 
 ### Should an Insurer Choose a Lakehouse or a Data Warehouse?
 
 Choose a lakehouse when documents, images and raw change logs must sit beside tables, with data science on the same copy. Choose a warehouse when the work is mostly SQL reporting on structured data. Fabric, Databricks and Snowflake each support both patterns today, so your team's skills usually settle it.
+
+[image]
