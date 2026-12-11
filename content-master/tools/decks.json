@@ -54,9 +54,10 @@
     ]
    },
    {
-    "title": "Want a Second Opinion on Your AI Search Visibility?",
-    "hl": "Second Opinion",
-    "button": "Book a Free Call"
+    "label": "Takeaway",
+    "title": "Ranking Was Never the Whole Story. Being Named Is.",
+    "hl": "Being Named",
+    "body": "Which AI engine do your buyers use first?"
    }
   ]
  },
@@ -106,9 +107,10 @@
     "icon": "doc"
    },
    {
-    "title": "Want a Second Opinion on Your AI Search Visibility?",
-    "hl": "Second Opinion",
-    "button": "Book a Free Call"
+    "label": "Takeaway",
+    "title": "Your Buyers Are Already Writing the Prompts",
+    "hl": "Already Writing",
+    "body": "Which page type would catch yours?"
    }
   ]
  },
@@ -279,9 +281,10 @@
     "body": "Same wording, fresh chat, every month."
    },
    {
-    "title": "Want a Second Opinion on Your AI Search Visibility?",
-    "hl": "Second Opinion",
-    "button": "Book a Free Call"
+    "label": "Takeaway",
+    "title": "Pick Five Prompts and Run Them Today",
+    "hl": "Run Them Today",
+    "body": "Which stage will you fail first?"
    }
   ]
  },
@@ -426,6 +429,75 @@
     "title": "Book a Free 30 Minute Call",
     "hl": "Free 30 Minute Call",
     "button": "Book a Call"
+   }
+  ]
+ },
+ {
+  "id": "cm-li-cr3",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Building in Public",
+    "title": "Claude Duet vs ChatGPT Dots",
+    "hl": "Duet vs ChatGPT Dots",
+    "body": "What I hand off to an agent, and what I keep."
+   },
+   {
+    "label": "The wrong question",
+    "title": "Stop Comparing Features. Decide Where Your Approval Sits.",
+    "hl": "Where Your Approval Sits",
+    "body": "Both agents can research, draft and keep working in the background. What decides it is which steps run on their own, and which wait for your yes."
+   },
+   {
+    "label": "Where they differ",
+    "title": "Two Ways to Run an Agent",
+    "hl": "Two Ways",
+    "items": [
+     [
+      "Duet",
+      "Works in the background on its own machine, messages you first, pauses for your yes on sensitive steps."
+     ],
+     [
+      "Dots",
+      "Always on with its own cloud computer, reachable in ChatGPT, Slack or Teams, with rules per action. From public reporting, Dec 2026."
+     ]
+    ]
+   },
+   {
+    "label": "What I delegate",
+    "title": "What I Hand Off",
+    "hl": "Hand Off",
+    "steps": [
+     "Topic research from posts I'd comment on anyway.",
+     "Comment drafts every hour, never posted on their own.",
+     "First drafts and slides, including this carousel."
+    ]
+   },
+   {
+    "label": "What stays with me",
+    "title": "What I Keep",
+    "hl": "Keep",
+    "steps": [
+     "The final yes.",
+     "The take.",
+     "The rules for how to blog, post and comment."
+    ]
+   },
+   {
+    "label": "Fair to Dots",
+    "title": "When Dots May Fit Better",
+    "hl": "Dots May Fit Better",
+    "steps": [
+     "Your team lives in Slack or Teams.",
+     "You already work in ChatGPT and want past chats as context.",
+     "You want to watch its browser live and take over."
+    ]
+   },
+   {
+    "label": "Takeaway",
+    "title": "Which Content Job Would Never Leave Your Hands?",
+    "hl": "Never Leave Your Hands",
+    "body": "Mine is the final yes."
    }
   ]
  }

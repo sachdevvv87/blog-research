@@ -104,7 +104,7 @@ function html(deck, s, i, n) {
   if (s.score) m += `<div class="score">${s.score.map(x=>`<div class="sr"><div class="n">${x[0]}</div><div class="bar ${x[0]==0?'z':''}" style="width:${x[0]==0?300:150+x[0]*190}px">${esc(x[1])}</div></div>`).join('')}</div>`;
   if (s.chips) m = `<div class="chips">${s.chips.map((c,k)=>`<span class="chip ${k==s.on?'on':''}">${esc(c)}</span>`).join('')}</div>` + m;
   if (s.body) m += `<div class="body">${esc(s.body)}</div>`;
-  if (s.items) m += `<div class="items">${s.items.map(x => `<div class="item"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div>`;
+  if (s.items) m += `<div class="items">${s.items.map(x => `<div class="item"><b style="min-width:${String(x[0]).length>2?110:44}px">${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div>`;
   if (s.source) m += `<div class="src">${esc(s.source)}</div>`;
   if (s.button) m += `<div class="btn">${esc(s.button)}</div>`;
   return `<html><head><meta charset="utf-8"><style>${css}</style></head><body><div class="glow1"></div><div class="glow2"></div><div class="grid"></div>${cover?'<div class="rings"></div>':''}
@@ -126,6 +126,6 @@ ${n>1?`<div class="prog"><i style="width:${Math.round((i+1)/n*100)}%"></i></div>
       const f = path.join(out, d.id, `slide-${i + 1}.png`); await pg.screenshot({ path: f }); manifest[d.id].push(f);
     }
   }
-  fs.writeFileSync(path.join(out, 'manifest.json'), JSON.stringify(manifest, null, 2));
+  fs.writeFileSync(path.join(out, 'render-log.json'), JSON.stringify(manifest, null, 2));
   await br.close(); console.log(Object.entries(manifest).map(([k, v]) => k + ': ' + v.length).join('\n'));
 })();
