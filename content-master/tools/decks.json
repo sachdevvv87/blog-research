@@ -1,0 +1,432 @@
+[
+ {
+  "id": "cm-li-f1",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "AI Search Visibility",
+    "title": "Your Website Is Only 5 to 10% of What AI Search Reads About You",
+    "hl": "5 to 10%",
+    "body": "Here is where the other 90% comes from."
+   },
+   {
+    "label": "Half of consumers",
+    "title": "Now Use AI-Powered Search",
+    "hl": "AI-Powered Search",
+    "donut": [
+     50,
+     "1 in 2 consumers"
+    ],
+    "body": "Your buyers ask ChatGPT, Perplexity and Google AI Overviews before they open your site.",
+    "source": "Source: McKinsey, Oct 2025"
+   },
+   {
+    "label": "The sources",
+    "title": "Your Own Site Is 5 to 10% of the Sources",
+    "hl": "5 to 10%",
+    "stack": [
+     7.5,
+     "Your site: 5 to 10%",
+     "Everyone else: 90 to 95%"
+    ],
+    "source": "Source: McKinsey, Oct 2025",
+    "body": "The rest is reviews, comparison pages, forums, partner blogs and press."
+   },
+   {
+    "label": "The gap",
+    "title": "Only 16% of Brands Track It",
+    "hl": "16%",
+    "donut": [
+     16,
+     "of brands track AI search"
+    ],
+    "body": "So the gap is open.",
+    "source": "Source: McKinsey CMO survey, Sept 2025"
+   },
+   {
+    "label": "What to do",
+    "title": "Three Fixes to Start With",
+    "hl": "Three Fixes",
+    "steps": [
+     "Rewrite key pages answer-first.",
+     "Get named on third-party pages buyers trust.",
+     "Track 20 buyer prompts every month."
+    ]
+   },
+   {
+    "title": "Want a Second Opinion on Your AI Search Visibility?",
+    "hl": "Second Opinion",
+    "button": "Book a Free Call"
+   }
+  ]
+ },
+ {
+  "id": "cm-li-cr1",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Friday Lesson",
+    "title": "Your Search Console Already Lists the Questions Buyers Ask AI",
+    "hl": "Questions Buyers Ask AI",
+    "body": "Pull them in 15 minutes."
+   },
+   {
+    "label": "Why it works",
+    "title": "Long Queries Are Buyers Typing Their Prompts",
+    "hl": "Typing Their Prompts",
+    "body": "People talk to Google like they talk to AI now. Anything 8 words or longer is a good place to start.",
+    "icon": "search"
+   },
+   {
+    "label": "Step 1",
+    "title": "Pull the Queries",
+    "hl": "Queries",
+    "body": "Search Console, Performance, Queries. Filter with a custom regex for 8 or more words, last 3 months. Export the list.",
+    "icon": "filter"
+   },
+   {
+    "label": "Step 2",
+    "title": "Group Them by Buying Stage",
+    "hl": "Buying Stage",
+    "body": "Problem, comparison, pricing, proof. Most teams find a pile at comparison and pricing.",
+    "icon": "list"
+   },
+   {
+    "label": "Step 3",
+    "title": "Turn Them Into Tracked Prompts",
+    "hl": "Tracked Prompts",
+    "body": "Pick 20. Run them in ChatGPT and Perplexity every month. Score who gets named.",
+    "icon": "target"
+   },
+   {
+    "label": "Step 4",
+    "title": "Answer Them on the Page",
+    "hl": "on the Page",
+    "body": "The question becomes the H2. The answer sits in the first two lines. Proof comes next.",
+    "icon": "doc"
+   },
+   {
+    "title": "Want a Second Opinion on Your AI Search Visibility?",
+    "hl": "Second Opinion",
+    "button": "Book a Free Call"
+   }
+  ]
+ },
+ {
+  "id": "cm-li2",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "AI Search Visibility",
+    "title": "20 Buyer Prompts to Test Your AI Visibility This Week",
+    "hl": "20 Buyer Prompts",
+    "body": "Four buying stages, five prompts each."
+   },
+   {
+    "title": "Prompts 1 to 5",
+    "hl": "1 to 5",
+    "items": [
+     [
+      "1",
+      "What is the best way to solve [problem] for a [size] [industry] team?"
+     ],
+     [
+      "2",
+      "Why does [problem] keep happening in [industry]?"
+     ],
+     [
+      "3",
+      "How do B2B teams fix [problem] without hiring?"
+     ],
+     [
+      "4",
+      "What tools help with [problem]?"
+     ],
+     [
+      "5",
+      "What should I look for in a [category] tool?"
+     ]
+    ],
+    "chips": [
+     "Problem",
+     "Comparison",
+     "Pricing",
+     "Proof"
+    ],
+    "on": 0
+   },
+   {
+    "title": "Prompts 6 to 10",
+    "hl": "6 to 10",
+    "items": [
+     [
+      "6",
+      "Best [category] for [size] SaaS teams"
+     ],
+     [
+      "7",
+      "[Your brand] vs [competitor]: which fits [use case]?"
+     ],
+     [
+      "8",
+      "Top alternatives to [competitor]"
+     ],
+     [
+      "9",
+      "[A] vs [B] vs [Your brand]"
+     ],
+     [
+      "10",
+      "Which [category] tool is easiest to set up?"
+     ]
+    ],
+    "chips": [
+     "Problem",
+     "Comparison",
+     "Pricing",
+     "Proof"
+    ],
+    "on": 1
+   },
+   {
+    "title": "Prompts 11 to 15",
+    "hl": "11 to 15",
+    "items": [
+     [
+      "11",
+      "How much does [category] software cost?"
+     ],
+     [
+      "12",
+      "What does [your brand] cost?"
+     ],
+     [
+      "13",
+      "Is [your brand] worth it for a [size] team?"
+     ],
+     [
+      "14",
+      "What are the downsides of [your brand]?"
+     ],
+     [
+      "15",
+      "Does [your brand] have a free trial or audit?"
+     ]
+    ],
+    "chips": [
+     "Problem",
+     "Comparison",
+     "Pricing",
+     "Proof"
+    ],
+    "on": 2
+   },
+   {
+    "title": "Prompts 16 to 20",
+    "hl": "16 to 20",
+    "items": [
+     [
+      "16",
+      "Who are [your brand]'s customers?"
+     ],
+     [
+      "17",
+      "Are there reviews of [your brand]?"
+     ],
+     [
+      "18",
+      "Is [your brand] a good fit for [industry]?"
+     ],
+     [
+      "19",
+      "What do people say about [your brand] on Reddit?"
+     ],
+     [
+      "20",
+      "Who are the leading [category] providers?"
+     ]
+    ],
+    "chips": [
+     "Problem",
+     "Comparison",
+     "Pricing",
+     "Proof"
+    ],
+    "on": 3
+   },
+   {
+    "label": "How to score",
+    "title": "Score Each Answer",
+    "hl": "Score",
+    "score": [
+     [
+      3,
+      "Named first"
+     ],
+     [
+      2,
+      "Named later"
+     ],
+     [
+      1,
+      "Mentioned"
+     ],
+     [
+      0,
+      "Missing"
+     ]
+    ],
+    "body": "Same wording, fresh chat, every month."
+   },
+   {
+    "title": "Want a Second Opinion on Your AI Search Visibility?",
+    "hl": "Second Opinion",
+    "button": "Book a Free Call"
+   }
+  ]
+ },
+ {
+  "id": "cm-li8",
+  "slides": [
+   {
+    "label": "Same intro, two versions",
+    "title": "Only One Tells the Reader What to Do",
+    "hl": "What to Do",
+    "panels": [
+     {
+      "tag": "Before",
+      "text": "Churn is a challenge for every SaaS company, and there are many strategies that can help."
+     },
+     {
+      "tag": "After",
+      "text": "Fix onboarding before you touch pricing. Customers who never reach a first win rarely stay."
+     }
+    ],
+    "source": "Made-up example"
+   }
+  ]
+ },
+ {
+  "id": "cm-ig2",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "AEO",
+    "title": "SEO vs AEO: One Slide Each",
+    "hl": "One Slide Each",
+    "body": "What changes when AI is the reader."
+   },
+   {
+    "label": "Goal",
+    "versus": [
+     [
+      "SEO",
+      "Rank on page one"
+     ],
+     [
+      "AEO",
+      "Be named in the answer"
+     ]
+    ]
+   },
+   {
+    "label": "Unit of success",
+    "versus": [
+     [
+      "SEO",
+      "A click"
+     ],
+     [
+      "AEO",
+      "A citation"
+     ]
+    ]
+   },
+   {
+    "label": "Where it happens",
+    "versus": [
+     [
+      "SEO",
+      "Your own pages"
+     ],
+     [
+      "AEO",
+      "Your pages plus everyone else's"
+     ]
+    ],
+    "body": "Reviews, comparison pages, forums and press."
+   },
+   {
+    "label": "How you check",
+    "versus": [
+     [
+      "SEO",
+      "Weekly rank tracking"
+     ],
+     [
+      "AEO",
+      "20 prompts, run monthly"
+     ]
+    ],
+    "body": "Score who gets named."
+   },
+   {
+    "title": "Keep SEO. Add the AEO Line to Your Report.",
+    "hl": "AEO Line",
+    "button": "Book a Free Call"
+   }
+  ]
+ },
+ {
+  "id": "cm-ig5",
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Hiring",
+    "title": "5 Questions to Ask Before Hiring a Content Writer",
+    "hl": "5 Questions",
+    "body": "For B2B SaaS teams."
+   },
+   {
+    "label": "Question 1",
+    "title": "How Will You Learn Our Product?",
+    "hl": "Learn Our Product",
+    "body": "Look for interviews, demos and customer calls, not just a brief.",
+    "icon": "book"
+   },
+   {
+    "label": "Question 2",
+    "title": "Who Is the Reader, in Your Words?",
+    "hl": "in Your Words",
+    "body": "A good writer names the buyer, the job and the objection.",
+    "icon": "user"
+   },
+   {
+    "label": "Question 3",
+    "title": "What Will You Push Back On?",
+    "hl": "Push Back",
+    "body": "Someone who agrees with everything is a typist.",
+    "icon": "chat"
+   },
+   {
+    "label": "Question 4",
+    "title": "How Do You Source Facts?",
+    "hl": "Source Facts",
+    "body": "Named reports with dates, checked on the source page.",
+    "icon": "shield"
+   },
+   {
+    "label": "Question 5",
+    "title": "Will AI Engines Be Able to Quote the Page?",
+    "hl": "Quote the Page",
+    "body": "Answer-first structure, clear headings, stated prices and proof.",
+    "icon": "search"
+   },
+   {
+    "title": "Book a Free 30 Minute Call",
+    "hl": "Free 30 Minute Call",
+    "button": "Book a Call"
+   }
+  ]
+ }
+]
