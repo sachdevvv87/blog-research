@@ -1,0 +1,19 @@
+Most B2B teams have never asked ChatGPT who it recommends in their category. And their buyers already have. Here is a 7 step check you can run in 30 minutes. No tools needed.
+---
+Step 1. Write 20 buyer prompts. Not keywords. Full questions your buyer would type, like "best [category] for a 50 person SaaS team". Mix problem, comparison and pricing questions.
+---
+Step 2. Run each prompt in ChatGPT, Perplexity and Google AI Overviews. Same wording, fresh chat every time. Each engine names different brands.
+---
+Step 3. Log the answer, not the ranking. Who got named? In what order? Were you there at all? A blank next to your brand is a result too.
+---
+Step 4. Score every prompt. Named first: 3. Named later: 2. Mentioned without detail: 1. Missing: 0. Now you have a number, not a feeling.
+---
+Step 5. Note which sources the engine leaned on. Reviews, comparison pages, forums, press. Those decide if you get named, and most are not your own site.
+---
+Step 6. Find the pattern. Missing on pricing prompts? Your pricing is hidden. Missing on comparisons? Someone else wrote that page. The gaps tell you what to fix first.
+---
+Step 7. Repeat every month with the same 20 prompts. One check is a snapshot. Twelve make a trend you can show your CEO.
+---
+I built a 20 prompt tracker with the scoring sheet for this exact check. DM me "tracker" and I'll send it over.
+
+#AEO #AISearch #B2BMarketing
