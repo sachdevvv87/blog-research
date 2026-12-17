@@ -500,5 +500,22 @@
     "body": "Mine is the final yes."
    }
   ]
+ },
+ {
+  "id": "cm-li-shop5",
+  "slides": [
+   {
+    "label": "Shopify, $1M to $5M",
+    "title": "5 Habits That Break Between $1M and $5M",
+    "hl": "Break",
+    "steps": [
+     "Doing every job yourself.",
+     "Trusting the dashboard over the bank balance.",
+     "Letting each ad platform grade its own work.",
+     "Saying yes to every side project.",
+     "Running on instinct, with no weekly cash view."
+    ]
+   }
+  ]
  }
 ]
