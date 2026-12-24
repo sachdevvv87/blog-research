@@ -78,6 +78,8 @@ Rules read: help.shopify.com/en/manual/shopify-catalog/requirements, support.goo
 
 ## Shopify facts used in all three guides (read December 24, 2026)
 - help.shopify.com/en/manual/online-sales-channels/agentic-storefronts: on by default for eligible stores, terms, privacy and return policies needed, managed in Sales channels > Agentic, AI orders show where they came from.
+- .../agentic-storefronts/agentic-home: the Agentic page previews how products appear and may rank, and shows how they perform in AI channels.
+- .../agentic-storefronts/google: Gemini needs a linked Google Merchant Center account and sales to the US, Canada or Australia. Still rolling out.
 - .../agentic-storefronts/chatgpt and /microsoft: store must sell to customers in the United States.
 - .../agentic-storefronts/knowledge-base: facts AI agents use about the store.
 - help.shopify.com/en/manual/shopify-catalog/requirements: title, at least 1 image, price above 0, published, not hidden from search. No photo size is given. 500 by 500 pixels is Google's rule.
