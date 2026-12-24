@@ -13,3 +13,5 @@ def page2(who,why,rows,extra=''):
     return f'<div class="who2"><h2>Who this is for</h2><ul>{w}</ul></div><div class="why"><h2>Why it matters</h2><p>{why}</p>{extra}</div><div class="hap"><h2>What happens if you do it</h2><div class="far">{r}</div></div>'
 def quote(q,n,t,f): return f'<div class="q"><p>“{q}”</p><p class="n">{n}<span>{t}</span></p><p class="f">{f}</p></div>'
 B1='Stores making $1,000 to $5,000 a month';B2='Stores making $5,000 to $20,000 a month';B3='Stores making $20,000 a month and beyond'
+def nx(t): return f'<p class="nx">{t}</p>'
+SM='We asked each question once, on December 24, 2026, with one AI search tool%s. ChatGPT, Gemini and Copilot may give different answers.'

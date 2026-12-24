@@ -6,23 +6,25 @@ css='''.bub{position:absolute;background:#fff;border-radius:26px;padding:6mm 8mm
 .vs{display:grid;grid-template-columns:1fr 1fr;border-radius:18px;overflow:hidden}.vs>div{padding:6mm 7mm}.vs .l{background:var(--mint)}.vs .r{background:#FCF1D8}.vs b.s{display:block;font-size:34pt;font-weight:800;line-height:1.1;letter-spacing:-.03em;color:var(--forest)}.vs small{font-size:10.5pt;font-weight:800;color:var(--mut)}'''
 art='<div class="bub" style="left:0;top:12mm;transform:rotate(-4deg)"><b>1.5</b><span>one review site</span></div><div class="bub" style="left:57mm;top:40mm;transform:rotate(3deg)"><b>2.2</b><span>another one</span></div><div class="bub" style="right:0;top:8mm;transform:rotate(-2deg);background:#286A46;color:#fff"><b>4.6</b><span>a third one</span></div><p class="cap">One store. Three very different scores.</p>'
 
-p=[('cv','background:#DCEAE1;color:#1B4332',cover(B2,T,'Shoppers ask AI if your store is any good. Do you know what it tells them?',art,'5 pages. Start with 10 minutes.')),
+p=[('cv','background:#DCEAE1;color:#1B4332',cover(B2,T,'Shoppers ask AI if a store is any good. So we asked about 8 stores. The answers surprised us.',art,'5 pages. Start with 10 minutes.')),
+('','',f'''<p class="kick">What happened</p><h2>AI missed 225 reviews</h2><p class="st">One small store has a great score on its website. So we asked AI, “How do customers rate this store?” AI gave us a different score, from a different place.</p>
+<div class="vs" style="margin-top:5mm"><div class="l"><small>On the store’s website</small><b class="s">4.9</b>from 225 reviews</div><div class="r"><small>What AI told us</small><b class="s">4.5</b>from 11 reviews on Trustpilot</div></div>
+<h3 class="sp">Was it just bad luck? We tried 7 more.</h3>
+<div class="big sm"><div class="z">0<small> of 8</small></div><p>AI never used the reviews on the store’s own website. <b>Not once.</b></p></div>
+<div class="rows sm"><div><b>For 6 stores</b><span>AI used other sites, like Trustpilot.</span></div><div><b>For 2 small stores</b><span>AI found nothing. So it talked about a different store.</span></div></div>
+<p class="sm"><b>Then, some good news.</b> We asked about 2 products, not stores. For one of them, AI did use the reviews on the brand’s own page.</p>
+{nx('So what does AI tell people about you?')}
+<p class="src">{SM % ''}</p>'''),
 ('big2','',page2(['You have happy customers.','You have good reviews on your store.','You’ve never asked AI what it says about you.'],'Before people buy from a store they don’t know, they check it. More of them now ask AI. If AI can’t find your good reviews, it shows them something else. That can cost you the sale.',[
 ('25%','Ask AI about your store.','10 minutes','You know your score and where AI got it.'),
 ('50%','Take over that review page and ask 20 customers for a review.','1 hour','New, real reviews start to show up where AI looks.'),
-('100%','Ask AI again every month.','10 minutes a month','You spot a bad or old score early, before it costs you more sales.')])),
-('','',f'''<p class="kick">What we found</p><h2>AI didn’t use the stores’ own reviews</h2>
-<div class="big sp"><div class="z">0<small> of 8</small></div><p>We asked AI how customers rate 8 stores. <b>It never used the reviews on the store’s own website.</b></p></div>
-<div class="rows sp"><div><b>For 6 stores</b><span>AI used other sites, like Trustpilot.</span></div><div><b>For 2 small stores</b><span>AI found nothing. So it talked about a different store.</span></div></div>
-<div class="sp"><h3 style="margin-bottom:3mm">One small store, two scores</h3><div class="vs"><div class="l"><small>On its own website</small><b class="s">4.9</b>from 225 reviews</div><div class="r"><small>What AI said</small><b class="s">4.5</b>from 11 reviews</div></div></div>
-<div class="pan o sp"><h3>One good surprise</h3><p>We also asked about 2 products, not stores. For one of them, AI did use the reviews on the brand’s own page. So keep reviews on your product pages.</p></div>
-<p class="src end">We asked each question once, on December 24, 2026. We used one AI search tool. ChatGPT, Gemini and Copilot may give different answers.</p>'''),
-('','',f'''<p class="kick">Step 1</p><h2>Ask AI about your store</h2><p class="lead">Open ChatGPT or Gemini. Start a new chat for each question.</p>
+('100%','Ask AI again every month.','10 minutes a month','You spot a bad or old score early, before it costs you more sales.')])+nx('Ready? Go and ask.')),
+('','',f'''<p class="kick">Your turn: step 1</p><h2>Ask AI about your store</h2><p class="lead">Ask what we asked. Open ChatGPT or Gemini, and start a new chat for each question.</p>
 <div class="msg sp" style="font-size:13.5pt"><b class="t">Question 1: your store</b>I want to order from <i>your store name and web address</i>. Do customers like it? What’s the score, how many reviews, and which website is it from?</div>
 <div class="msg sm" style="background:#286A46;font-size:13.5pt"><b class="t">Question 2: your best seller</b>Do customers like the <i>product name</i> from <i>your store name</i>? What’s the score, how many reviews, and which website is it from?</div>
 <h3 class="sp">Write it down</h3>
 <table class="sm"><thead><tr><th style="width:27%"></th><th style="width:18%">Score</th><th style="width:22%">How many?</th><th>Which website?</th></tr></thead><tbody>{''.join(f'<tr><td style="height:14mm"><b>{x}</b></td><td></td><td></td><td></td></tr>' for x in ['My store','My best seller','My real score'])}</tbody></table>'''),
-('','',f'''<p class="kick">Step 2</p><h2>Now do one thing</h2>
+('','',f'''<p class="kick">Your turn: step 2</p><h2>Help AI find your good reviews</h2><p class="lead">What did AI say? Find your answer below.</p>
 <div class="rows sp"><div><b>AI used a review site</b><span>Sign up there for free. Say the page is yours. Reply to the reviews.</span></div><div><b>AI found nothing</b><span>Make a free page on one review site. Use your exact store name.</span></div><div><b>AI used your own page</b><span>Great. Keep asking for reviews.</span></div></div>
 <div class="msg sp"><b class="t">Send this to your last 20 customers</b>Hi <i>name</i>, thanks for buying the <i>product</i>. How was it? Good or bad, please tell other shoppers here: <i>link</i>. It takes a minute. If something went wrong, just reply and I’ll help. <i>Your name</i></div>
 <p class="sm"><b>Play fair.</b> Ask everyone, not just happy customers. Don’t give gifts for good reviews.</p>

@@ -66,3 +66,10 @@ td{padding:3.6mm 3mm 3.6mm 0;border-bottom:1.5px solid var(--line);vertical-alig
 .hap{margin-top:9mm}.hap .far{margin-top:5mm;gap:5.5mm}.hap .far>div{align-items:start;grid-template-columns:32mm 1fr}
 .hap .far p{line-height:1.42;font-size:12.3pt}.hap .far span{white-space:nowrap}.hap .get{color:var(--forest);margin-top:1mm}
 .big2 .who2 li{font-size:14pt;padding:1.7mm 0 1.7mm 9mm}.big2 .why p{font-size:14pt}.big2 .hap .far{gap:8mm;margin-top:6mm}.big2 .hap .far p{font-size:13.5pt}.big2 .hap{margin-top:12mm}.big2 .why{margin-top:10mm}
+
+/* story flow */
+.nx{margin-top:auto;font-size:15pt;font-weight:800;color:var(--green);line-height:1.35}.nx+.src{margin-top:4mm}
+.st{font-size:13.5pt;line-height:1.5;margin-top:4mm}
+.hap+.nx{padding-top:5mm}
+.sm4 h2{font-size:23pt}.sm4 .st{font-size:12.5pt;margin-top:3mm}.sm4 .who2{margin-top:8mm}.sm4 .who2 h2,.sm4 .why h2,.sm4 .hap h2{font-size:16pt}.sm4 .who2 ul{margin-top:2mm}.sm4 .who2 li{font-size:12.3pt;padding:.8mm 0 .8mm 7mm}.sm4 .who2 li:before{top:2.4mm;width:3.4mm;height:3.4mm}
+.sm4 .why{margin-top:5mm;padding:5mm 7mm}.sm4 .why p{font-size:12.3pt;margin-top:1mm}.sm4 .hap{margin-top:6mm}.sm4 .hap .far{gap:4mm;margin-top:3mm}.sm4 .hap .far p{font-size:12pt}.sm4 .hap .far .p{font-size:24pt}.sm4 .hap .get{margin-top:0}
