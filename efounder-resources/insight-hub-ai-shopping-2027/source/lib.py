@@ -15,3 +15,5 @@ def quote(q,n,t,f): return f'<div class="q"><p>“{q}”</p><p class="n">{n}<spa
 B1='Stores making $1,000 to $5,000 a month';B2='Stores making $5,000 to $20,000 a month';B3='Stores making $20,000 a month and beyond'
 def nx(t): return f'<p class="nx">{t}</p>'
 SM='We asked each question once, on December 24, 2026, with one AI search tool%s. ChatGPT, Gemini and Copilot may give different answers.'
+
+def tried(h,t,a,b,note,st=''): return f'<div class="try" style="{st}"><div><h3>{h}</h3><p>{t}</p></div><div class="ba"><div>Before<b>{a}</b></div><div class="g">After<b>{b}</b></div></div><small>{note}</small></div>'
