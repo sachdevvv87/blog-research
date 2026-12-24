@@ -54,6 +54,13 @@ Question: "best X under $Y, which one should I buy and from which store?"
 
 Specific questions, one per small store: ring lost to Walmart, T-shirt lost to Walmart, roses lost to H-E-B and Walmart. The 150cm nest swing question returned MyDeal listings: a rope version first, and the mat version second. The mat listing names Heavenly Hammocks as the only stockist, so that is the "one small store".
 
+**Correction and second run (same day, same tool, same questions):**
+- MyDeal is closed. mydeal.com.au and the swing listing both return "Mydeal has been discontinued" (HTTP 410). So AI sent us to a dead page both times. The first version of this guide wrongly said the store itself "made the list".
+- Second run, first product named: P.F. Candle, Simons, Harkla, Uniqlo AIRism, Allbirds, Under Armour and Peet's again. Dog hoodie changed from Reddy (Petco) to Frisco (Chewy). So 7 of 8 were the same.
+- Hiking T-shirt: Uniqlo was named first both times, but the closing advice in run 2 leaned to REI.
+- Nest swing, run 2: the 150cm rope swing on MyDeal, with Heavenly Hammocks named as the only stockist.
+- The other three small stores were not named in either run (run 2 gave Caitlyn Minimalist, Walmart, and FTD or Piney Rose Floral).
+
 ## Guide 4: Is Your Product Data Ready for AI Shopping in 2027?
 Structured data on one product page per store (Bombas blocked, so 7).
 
@@ -68,3 +75,14 @@ Structured data on one product page per store (Bombas blocked, so 7).
 | Sprout | no | no | no | no | no | no | no |
 
 Rules read: help.shopify.com/en/manual/shopify-catalog/requirements, support.google.com/merchants/answer/7052112, developers.openai.com/commerce/specs/file-upload/products
+
+## Shopify facts used in all three guides (read December 24, 2026)
+- help.shopify.com/en/manual/online-sales-channels/agentic-storefronts: on by default for eligible stores, terms, privacy and return policies needed, managed in Sales channels > Agentic, AI orders show where they came from.
+- .../agentic-storefronts/chatgpt and /microsoft: store must sell to customers in the United States.
+- .../agentic-storefronts/knowledge-base: facts AI agents use about the store.
+- help.shopify.com/en/manual/shopify-catalog/requirements: title, at least 1 image, price above 0, published, not hidden from search. No photo size is given. 500 by 500 pixels is Google's rule.
+
+## Founder quotes (from published eFounder interviews, none of them own a tested store)
+- Guide 1: Nirmal Gyanwali, efounder.club/fix-ecommerce-store-leaks
+- Guide 3: Heath Squier, efounder.club/honest-coffee-curation
+- Guide 4: Matthew Hapgood, efounder.club/matt-hapgood-shopify-seo
