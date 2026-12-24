@@ -1,0 +1,58 @@
+@page{size:A4;margin:0}
+:root{--ink:#2B2C34;--mut:#5C6068;--line:#DDE4E0;--forest:#1B4332;--green:#286A46;--sage:#4D7B57;--mint:#E9F1EC;--amber:#F2B53A;--amberd:#B9801F;--red:#B23A32}
+*{box-sizing:border-box}html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:Mulish,Arial,sans-serif;color:var(--ink);font-size:12.5pt;line-height:1.55;background:#fff}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}
+.pg{width:210mm;height:297mm;position:relative;overflow:hidden;padding:20mm 20mm 24mm;break-after:page;display:flex;flex-direction:column}
+.pg:last-child{break-after:auto}
+.ft{position:absolute;left:20mm;right:20mm;bottom:10mm;display:flex;justify-content:space-between;font-size:8.5pt;font-weight:700;color:var(--mut)}
+.kick{font-size:10pt;font-weight:800;color:var(--green);margin-bottom:5px}
+h2{font-size:27pt;line-height:1.12;letter-spacing:-.025em;font-weight:800;max-width:165mm;text-wrap:balance}
+.lead{font-size:14pt;line-height:1.5;color:var(--mut);margin-top:10px;max-width:158mm}
+h3{font-size:15pt;font-weight:800;letter-spacing:-.01em;line-height:1.25}
+.sp{margin-top:9mm}.sm{margin-top:5mm}
+.src{font-size:8.8pt;line-height:1.45;color:var(--mut)}
+.click{font-weight:800;color:var(--green)}
+.logo{height:34px;display:block}
+/* cover */
+.cv{padding:18mm 20mm 20mm}
+.cv .top{display:flex;justify-content:space-between;align-items:center}
+.cv .chipw{background:#fff;border-radius:12px;padding:7px 12px}
+.cv .hub{font-size:10.5pt;font-weight:800}
+.cv .band{display:inline-block;border:1.5px solid currentColor;border-radius:99px;padding:5px 15px;font-size:10.5pt;font-weight:800;margin-top:15mm}
+.cv h1{font-size:39pt;line-height:1.06;letter-spacing:-.035em;font-weight:800;margin-top:6mm;max-width:168mm;text-wrap:balance}
+.cv .hook{font-size:15.5pt;line-height:1.45;margin-top:6mm;max-width:150mm;font-weight:600}
+.cv .art{flex:1;position:relative;margin-top:6mm}
+.cv .who{display:grid;grid-template-columns:1fr 1fr;gap:12mm;font-size:11.5pt;line-height:1.5;border-top:1.5px solid currentColor;padding-top:5mm}
+.cv .who b{display:block}
+/* message to paste */
+.msg{background:var(--forest);color:#fff;border-radius:18px;padding:7mm 8mm;font-size:12.5pt;line-height:1.55}
+.msg b.t{display:block;color:#F6D27A;font-size:11pt;margin-bottom:4px}
+.msg i{font-style:normal;background:rgba(255,255,255,.16);border-radius:6px;padding:0 6px;font-weight:800}
+/* rows */
+.rows{display:grid}
+.rows>div{display:grid;grid-template-columns:46mm 1fr;gap:7mm;padding:4.6mm 0;border-top:1.5px solid var(--line)}
+.rows>div:last-child{border-bottom:1.5px solid var(--line)}
+.rows b{font-weight:800}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8mm}
+.pan{border-radius:18px;padding:6.5mm 7mm;background:var(--mint)}
+.pan.o{background:#fff;border:1.8px solid var(--line)}
+.pan h3{margin-bottom:3mm}
+.pan li{list-style:none;padding:2mm 0;border-top:1px solid rgba(27,67,50,.16);line-height:1.4}
+.pan li:first-child{border-top:0}
+table{border-collapse:collapse;width:100%}
+th{text-align:left;font-size:10pt;font-weight:800;color:var(--mut);padding:0 3mm 2.5mm 0;border-bottom:2px solid var(--ink);vertical-align:bottom}
+td{padding:3.6mm 3mm 3.6mm 0;border-bottom:1.5px solid var(--line);vertical-align:top;line-height:1.4;font-size:12pt}
+.yes,.no{font-weight:800}.yes{color:var(--green)}.no{color:var(--red)}
+/* how far */
+.far{display:grid;gap:7mm}
+.far>div{display:grid;grid-template-columns:34mm 1fr;gap:6mm;align-items:center}
+.far .p{font-size:29pt;font-weight:800;letter-spacing:-.03em;color:var(--green);line-height:1}
+.far .bar{height:11px;border-radius:11px;background:var(--mint);overflow:hidden;margin-bottom:6px}.far .bar i{display:block;height:100%;background:var(--green);border-radius:11px}
+.far b{font-weight:800}.far span{color:var(--mut);font-size:11pt}
+.q{border-left:5px solid var(--amber);padding:1mm 0 1mm 7mm}
+.q p{font-size:17pt;line-height:1.38;font-weight:800;letter-spacing:-.012em;color:var(--forest)}
+.q .n{font-size:11.5pt;font-weight:800;letter-spacing:0;color:var(--ink);margin-top:3mm;line-height:1.4}.q .n span{display:block;font-weight:600;color:var(--mut)}
+.q .f{font-size:12pt;font-weight:500;letter-spacing:0;color:var(--ink);margin-top:3mm;line-height:1.5}
+.end{margin-top:auto}
+.blank{border-bottom:1.6px solid var(--ink);display:inline-block;height:14px}
